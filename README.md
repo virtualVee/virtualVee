@@ -7,8 +7,9 @@ I spent five years in healthtech, helping suppliers and partners integrate with 
 
 This is my workshop. It's where I keep:
 
-- **Experiments** and ideas I'm still learning from
+- **Tools** that solve a problem or make life a bit easier, such as my baby routine tracker: [Babsy](https://github.com/virtualVee/babsy) - a work in progress!
 - **Practice projects** to keep my skills sharp, such as my [Advent of Code solutions](https://github.com/virtualVee/challenges_advent-of-code)
+- **Experiments** and ideas I'm still learning from
 
 
 ## Currently
