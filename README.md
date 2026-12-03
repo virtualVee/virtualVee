@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi! 👋🙂 I'm Vanessa (a.k.a. virtualVee)
 
-<!--
-**virtualVee/virtualVee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I spent five years in healthtech, helping suppliers and partners integrate with EHR APIs, from onboarding through to go-live. Now I'm ready to get more hands-on and technical, whether that's business analysis, integration and implementation, or QA and technical writing.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What you'll find here
+
+This is my workshop. It's where I keep:
+
+- **Experiments** and ideas I'm still learning from
+- **Practice projects** to keep my skills sharp, such as my [Advent of Code solutions](https://github.com/virtualVee/challenges_advent-of-code)
+
+
+## Currently
+
+-  🌱 Rebuilding my portfolio at [vanessacorreia.com](https://vanessacorreia.com) using Hugo
+-  🔧 Working in JavaScript, TypeScript and React Native
+- 📍 Based in the UK, looking for remote or remote-first roles
+
+
+## Get in touch
+
+If you know of a role, or someone I should meet, I'd love to hear from you: [LinkedIn](https://www.linkedin.com/in/vanessacorreia)
